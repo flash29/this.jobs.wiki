@@ -2,4 +2,8 @@
 
 ## Getting Started
 
-* Installing 
+* [Installation ](https://github.com/flash29/this.jobs/wiki/Installation)
+
+## File Structure
+
+* 
