@@ -30,17 +30,3 @@ This folder contains the scripts for login and registration
 This folder contains all the images and icons used in the application
 
 /images
-#Backend
-### main.go
-
-Main function, contains Router and DB connection. All the APIs to be exposed are defined here.
-
-### controllers
-
-Business logic is coded in feed-controllers.go
-
-### models
-Model structures for Users, UserPosts and Comments are defined.
-
-### utils
-SQLite3 DB connectivity and migration steps.
