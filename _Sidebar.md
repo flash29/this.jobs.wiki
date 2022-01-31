@@ -10,4 +10,4 @@
 * [Backend](https://github.com/flash29/this.jobs/wiki/Backend)
 
 ## Documentation
-* [REST API Document] (https://github.com/flash29/this.jobs/wiki/REST-API-Documentation)
+* [REST API Document](https://github.com/flash29/this.jobs/wiki/REST-API-Documentation)
