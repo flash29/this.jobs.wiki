@@ -24,3 +24,10 @@ After the installation is complete use the command `npm start`.
 
 This starts a local server that hosts the react application at localhost:3000.
 
+## Backend
+
+Backend is coded in GoLang and SQLite3 in-memory database is being used to store the data.
+Golang (preferably version 1.17.6) and a GCC complier should be installed in your environment.
+
+Once Golang and GCC are installed, go to `backend` directory and enter the command `go run main.go`
+The server should be running on port 8080
