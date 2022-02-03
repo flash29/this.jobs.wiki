@@ -22,7 +22,8 @@ Code: 200 OK
         "content": "text here",
         "likes": 234,
         "comments" : null,
-        "tag" : "tags"
+        "tag" : "tags",
+        "attachments" : "base64 converted string here"
 }
 ```
 
@@ -38,7 +39,8 @@ Payload:
 {
         "createdBy": "userId",
         "content": "new post",
-        "tag" : "send the selected tag"
+        "tag" : "send the selected tag",
+        "attachments" : "base64 converted string here"
 }
 ```
 Response
@@ -58,6 +60,8 @@ Code: 200 OK
         "likes": 0,
         "comments" : null,
         "tag" : "tags"
+        "attachments" : "base64 converted string here"
+        "likeBy" : [list of userId's]
 }
 ```
 
@@ -74,6 +78,8 @@ Payload:
         "createdBy": "userId",
         "content": "update post",
         "tag" : "send the selected tag"
+        "attachments" : "base64 converted string here"
+        "likeBy" : [list of userId's]
 }
 ```
 Response
@@ -165,7 +171,7 @@ Code: 200 OK
 
 ```
 {
-        "id": "24", 
+        "commentId": 24, 
         "createdBy": "userid",
         "commentData": "text here",
         "post_id" : 123
