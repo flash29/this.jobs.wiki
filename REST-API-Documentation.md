@@ -1,23 +1,20 @@
 ### Retrieve Feed
 
-URL
-`localhost:8080/feed`
+URL: `<base_url>/feed`
 
-Request
-Method: `GET`
+Request Method: `GET`
 
-Response:
+Possible Response status : `200, 400`
 
-Possible status: 200, 400
-
-Message format: json
+Response format: array of json objects representing list of feed posts. All the posts are sorted by date created in descending order. The feed is first populated with `Job-Recruitement` tagged posts followed by other available posts.
 
 Example
 
-Code: 200 OK
+Response status: 200 OK
 
 ```
-{
+[
+ {
         "id": "2453", 
         "createdBy": "userid",
         "content": "text here",
@@ -25,15 +22,14 @@ Code: 200 OK
         "comments" : null,
         "tag" : "tags",
         "attachments" : "base64 converted string here"
-}
+ }
+]
 ```
 
 ### Create Post
- URL
-`localhost:8080/post`
+ URL: `localhost:8080/post`
 
-Request
-Method: `POST`
+Request Method: `POST`
 
 Payload: 
 ```
@@ -44,14 +40,13 @@ Payload:
         "attachments" : "base64 converted string here"
 }
 ```
-`createdBy` , `content` and `tag` are mandatory fields to create a new post.
-`attachments` can be any file which is base64 encoded
+Id representing the post is auto assigned and auto incremented in the backend. `createdBy` , `content` and `tag` are mandatory fields to create a new post. `attachments` can be any file which is base64 encoded
 
 Response:
 
-Possible status: 200, 400
+Possible status: `200, 400`
 
-Message format: json
+Response format: `json`
 
 Example
 
@@ -71,11 +66,9 @@ Code: 200 OK
 ```
 
 ### Update Post
-URL
-`localhost:8080/post/post_id`
+URL: `localhost:8080/post/post_id`
 
-Request
-Method: `PUT`
+Request Method: `PUT`
 
 Payload: 
 ```
@@ -87,12 +80,11 @@ Payload:
         "likeBy" : [list of userId's]
 }
 ```
-`createdBy` , `content` and `tag` are mandatory fields to create a new post.
-`attachments` can be any file which is base64 encoded
-Response
-Possible status: 200, 400
+`createdBy` , `content` and `tag` are mandatory fields to create a new post. `attachments` can be any file which is base64 encoded
 
-Message format: json
+Possible Response status: `200, 400`
+
+Response format: `json`
 
 Example
 
@@ -110,16 +102,13 @@ Code: 200 OK
 ```
 
 ### Delete Post
-URL
-`localhost:8080/post/post_id`
+URL: `localhost:8080/post/post_id`
 
-Request
-Method: `DELETE`
+Request Method: `DELETE`
 
-Response
-Possible status: 200, 400
+Possible Response status: `200, 400`
 
-Message format: json
+Response format: `json`
 
 Example
 
@@ -130,8 +119,9 @@ id #123 deleted
 ```
 
 ### Update Likes
-URL
-`localhost:8080/updatelikes/`
+URL: `localhost:8080/updatelikes/`
+
+Request Method: `PUT`
 
 Payload:
 ```
@@ -143,12 +133,9 @@ Payload:
 ```
 All the fields are mandatory
 
-Request Method: `PUT`
+Possible Response status: `200, 400`
 
-Response
-Possible status: 200, 400
-
-Message format: json
+Response format: `json`
 
 Example
 
@@ -168,11 +155,9 @@ Code: 400
 ```
 
 ### Post a Comment
-URL
-`localhost:8080/postcomment`
+URL: `localhost:8080/postcomment`
 
-Request
-Method: `POST`
+Request Method: `POST`
 
 Payload: 
 ```
@@ -183,10 +168,10 @@ Payload:
 }
 ```
 All the fields are mandatory
-Response
-Possible status: 200, 400
 
-Message format: json
+Possible Response status: `200, 400`
+
+Message format: `json`
 
 Example
 
