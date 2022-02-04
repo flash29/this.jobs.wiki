@@ -6,7 +6,7 @@ Request Method: `GET`
 
 Possible Response status : `200, 400`
 
-Response format: array of json objects representing list of feed posts. All the posts are sorted by date created in descending order. The feed is first populated with `Job-Recruitement` tagged posts followed by other available posts.
+Response format: array of json objects representing list of feed posts. All the posts are sorted by date created in descending order. The feed is first populated with `Job-Recruitment` tagged posts followed by other available posts.
 
 Example
 
