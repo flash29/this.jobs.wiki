@@ -11,6 +11,10 @@ This folder contains all the components used in
 
 /components<br>
 * NavBar<br>
+  * NavBar.js
+     * This file creates a navigation bar which stays fixed on the top of the application which allows users to access and route to the options - home, connections, jobs and settings. It also has a logout function that allows users to logout of their accounts. Further, the navigation bar has a search bar (created in the SearchBar folder) which allows user to perform searches. Navigation bar remains constant in every page that the application can be routed to.
+  * NavBar.css
+    * Styling for the Navigation bar
 * SearchBar <br>
    * SearchBar.js 
       * This file creates the search bar which allows the user to search for anything that they wish to, like - people, jobs etc. The search bar appears on the Navigation Bar in the main page <br>
