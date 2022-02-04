@@ -7,7 +7,7 @@ main function with Router and DB connection. All the APIs to be exposed are defi
 Business logic is coded in feed-controllers.go
 
 ### models
-model structures for Usr, UserPosts, Comment and Like are defined
+model structures for User, UserPosts, Comment and Like are defined
 
 ### utils
 SQLite3 Database connectivity and migration steps
