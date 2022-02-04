@@ -31,7 +31,8 @@ Backend is developed in GoLang ( version 1.17.6) and SQLite3 in-memory relationa
   Golang(preferably 1.17.6) and GCC(for Windows based systems) should be installed. SQLite is included in macOS and Mac OS X by default. It is located in the /usr/bin directory and is called sqlite3. SQLite should be installed on Windows based system
 
 * ### Starting the server
-  Navigate to the backend folder in the project setup and run the command `go get .` . This makes sure all the dependancies required are downloaded. Then issue the command `go run main.go` to start the server on port 8080 by default.
+  Navigate to the backend folder in the project setup and run the command `go get .` . This makes sure all the dependancies required are 
+  downloaded. Then issue the command `go run main.go` to start the server on port 8080 by default.
 
   To download the GORM and sqlite driver manually, run the command `go get -u gorm.io/gorm` followed by 
-`go get -u gorm.io/driver/sqlite`
+  `go get -u gorm.io/driver/sqlite`
