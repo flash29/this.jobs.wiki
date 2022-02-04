@@ -6,7 +6,8 @@ URL
 Request
 Method: `GET`
 
-Response
+Response:
+
 Possible status: 200, 400
 
 Message format: json
@@ -45,7 +46,9 @@ Payload:
 ```
 `createdBy` , `content` and `tag` are mandatory fields to create a new post.
 `attachments` can be any file which is base64 encoded
-Response
+
+Response:
+
 Possible status: 200, 400
 
 Message format: json
