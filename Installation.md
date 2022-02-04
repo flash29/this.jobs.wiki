@@ -2,7 +2,7 @@
 
 To set this project and run it. Clone the repo to your local environment using the following command.
 
-`git clone _link of this repo_`
+`git clone git@github.com:flash29/this.jobs.git`
 
 
 ## FrontEnd
