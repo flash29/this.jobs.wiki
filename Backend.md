@@ -7,7 +7,7 @@
 In controllers package, the handler methods that serve the request are present. `feed-controller.go` file has the handler methods. 
 
 ### models
-In models package, model structures for `User, UserPosts, Comment` and Like are currently defined. These structs relate to the database table when GORM configuration is included in them. 
+In models package, model structures for `User, UserPosts, Comment` and `Like` are currently defined. These structs relate to the database table when GORM configuration is included in them. 
 
 ### utils
 utils package deals with initializing database connection, creating required tables, and auto migrating the models.
