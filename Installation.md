@@ -26,8 +26,12 @@ This starts a local server that hosts the react application at localhost:3000.
 
 ## Backend
 
-Backend is coded in GoLang and SQLite3 in-memory database is being used to store the data.
-Golang (preferably version 1.17.6) and a GCC complier should be installed in your environment.
+Backend is developed in GoLang ( version 1.17.6) and SQLite3 in-memory relational database is used to persist the data. Gin framework is used for performing http operations and GORM library is used for object relational mapping. 
+* ### Pre-requisites
+  Golang(preferably 1.17.6) and GCC(for Windows based systems) should be installed. SQLite is included in macOS and Mac OS X by default. It is located in the /usr/bin directory and is called sqlite3. SQLite should be installed on Windows based system
 
-Once Golang and GCC are installed, go to `backend` directory and enter the command `go run main.go`
-The server should be running on port 8080
+* ### Starting the server
+  Navigate to the backend folder in the project setup and run the command `go get .` . This makes sure all the dependancies required are downloaded. Then issue the command `go run main.go` to start the server on port 8080 by default.
+
+  To download the GORM and sqlite driver manually, run the command `go get -u gorm.io/gorm` followed by 
+`go get -u gorm.io/driver/sqlite`
