@@ -37,11 +37,11 @@ This folder contains all the contents displayed when clicked on the navigation b
       * Styling for the comment-card.
   * PostCard
      * Card.js
-       * 
+       
      * Card.css
        * styling the card component
      * PostCard.js
-       * 
+       
      * PostCard.css
        * Styling for the postcard
   * Home.js
