@@ -43,6 +43,8 @@ Payload:
         "attachments" : "base64 converted string here"
 }
 ```
+`createdBy` , `content` and `tag` are mandatory fields to create a new post.
+`attachments` can be any file which is base64 encoded
 Response
 Possible status: 200, 400
 
@@ -82,6 +84,8 @@ Payload:
         "likeBy" : [list of userId's]
 }
 ```
+`createdBy` , `content` and `tag` are mandatory fields to create a new post.
+`attachments` can be any file which is base64 encoded
 Response
 Possible status: 200, 400
 
@@ -124,11 +128,19 @@ id #123 deleted
 
 ### Update Likes
 URL
-`localhost:8080/updatelikes/post_id/liked`
+`localhost:8080/updatelikes/`
 
-##### 'liked' is a boolean value
-Request
-Method: `PUT`
+Payload:
+```
+{
+    "postId":2,
+    "user_id":"User1",
+    "liked":true
+}
+```
+All the fields are mandatory
+
+Request Method: `PUT`
 
 Response
 Possible status: 200, 400
@@ -142,6 +154,13 @@ Code: 200 OK
 ```
 {
         "message" : "likes updated"
+}
+```
+
+Code: 400
+```
+{
+        "error" : "You have already liked the post"
 }
 ```
 
@@ -160,6 +179,7 @@ Payload:
         "post_id" : 123
 }
 ```
+All the fields are mandatory
 Response
 Possible status: 200, 400
 
