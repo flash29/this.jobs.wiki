@@ -6,7 +6,7 @@
 
 ## How to Use
 
-* 
+* [Frontend](https://github.com/flash29/this.jobs/wiki/Using-the-FrontEnd)
 
 ## File Structure
 
