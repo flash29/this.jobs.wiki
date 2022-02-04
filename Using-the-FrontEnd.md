@@ -4,6 +4,7 @@
 
 Use the text field area to write your text and select a Tag which is required to publish a post on this application. 
 if you want to attach an image to the post click on the image icon and select an image from your device and then click on the publish icon.
+
 [post clip](file:///Users/ranjeetmallipeddi/Documents/Projects/Academic%20Projects/SE/Post%20Clip.mp4)
 
 
