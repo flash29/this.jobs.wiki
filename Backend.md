@@ -1,13 +1,13 @@
 # Backend
-### main.go
 
-main function with Router and DB connection. All the APIs to be exposed are defined here.
+### main.go
+`main.go` is the entry point to start the server and is present in package `main`. All the http configuration needed for accepting incoming request and forwarding it to the handler methods is done in main.go. Database connection is also initialized when main.go is run. 
 
 ### controllers
-Business logic is coded in feed-controllers.go
+In controllers package, the handler methods that serve the request are present. `feed-controller.go` file has the handler methods. 
 
 ### models
-model structures for User, UserPosts, Comment and Like are defined
+In models package, model structures for `User, UserPosts, Comment` and Like are currently defined. These structs relate to the database table when GORM configuration is included in them. 
 
 ### utils
-SQLite3 Database connectivity and migration steps
+utils package deals with initializing database connection, creating required tables, and auto migrating the models.
