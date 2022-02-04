@@ -10,13 +10,13 @@ index.js
 This folder contains all the components used in 
 
 /components<br>
-> NavBar<br>
-> SearchBar <br>
+* NavBar<br>
+* SearchBar <br>
 * SearchBar.js 
-  *  This file creates the search bar which allows the user to search for anything that they wish to, like - people, jobs etc. The search bar appears on the Navigation Bar in the main page <br>
-*  SearchBar.css <br>
- * Styling for SearchBar components <br>
-> PostBox <br>
+* * This file creates the search bar which allows the user to search for anything that they wish to, like - people, jobs etc. The search bar appears on the Navigation Bar in the main page <br>
+* SearchBar.css <br>
+* * Styling for SearchBar components <br>
+* PostBox <br>
      /// PostBox.js
        -> This file creates a PostBox which allows a user to create a post with multimedia content - photos, pdfs and links. Further, the mandatory comment and tag fields are a part of the post-box. Tags help users to search for relevant content that they are looking for. Each time a user creates a post, the post gets updated on the user's feed. This component appears on the home page of the application.
      /// PostBox.css
