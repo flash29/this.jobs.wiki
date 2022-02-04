@@ -37,11 +37,11 @@ This folder contains all the contents displayed when clicked on the navigation b
       * Styling for the comment-card.
   * PostCard
      * Card.js
-       
+       * This component renders the contents of a single post. 
      * Card.css
        * styling the card component
      * PostCard.js
-       
+       * Sends data of each and every post to the Card Component which displays the data.
      * PostCard.css
        * Styling for the postcard
   * Home.js
