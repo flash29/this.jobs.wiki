@@ -32,13 +32,18 @@ This folder contains all the contents displayed when clicked on the navigation b
 * Home <br>
   * CommentCard
     * CommentCard.js
+      * This created a comment-card which is used to display the comments on a particular post.
     * CommentCar.css
       * Styling for the comment-card.
   * PostCard
      * Card.js
+       * 
      * Card.css
+       * styling the card component
      * PostCard.js
+       * 
      * PostCard.css
+       * Styling for the postcard
   * Home.js
     * This code builds the homepage of the application. It uses the components NavBar (navigation bar), SearchBar (search bar), PostCard and PostBox which were created. From the homepage, the user has access to the navigation bar which contains the options - home, connections, jobs and settings. It also has a postbox that allows users to create posts and whenever a post is created, it gets automatically posted onto the user's feed, which uses the postcard component.
 
