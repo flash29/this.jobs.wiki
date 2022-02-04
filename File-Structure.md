@@ -26,13 +26,31 @@ This folder contains all the components used in
      * PostBox.css
         * Styling for the PostBox
   
-This folder contains all the contents displayed in when clicked on the navigation bar
+This folder contains all the contents displayed when clicked on the navigation bar
 
 /dashboard
-  > Home <br>
-  > Connections <br>
-  > Jobs <br>
-  > Settings <br>
+* Home <br>
+  * CommentCard
+    * CommentCard.js
+    * CommentCar.css
+      * Styling for the comment-card.
+  * PostCard
+     * Card.js
+     * Card.css
+     * PostCard.js
+     * PostCard.css
+  * Home.js
+    * This code builds the homepage of the application. It uses the components NavBar (navigation bar), SearchBar (search bar), PostCard and PostBox which were created. From the homepage, the user has access to the navigation bar which contains the options - home, connections, jobs and settings. It also has a postbox that allows users to create posts and whenever a post is created, it gets automatically posted onto the user's feed, which uses the postcard component.
+
+* Connections <br>
+  * Connections.js 
+    * The connections page to which the user would be routed to when the user clicks on the connections button/link on the navigation bar.
+* Jobs <br>
+  * Jobs.js
+    * The jobs page to which the user would be routed to when the user clicks on the jobs button/link on the navigation bar. 
+* Settings <br>
+  * Settings.js
+    * The Settings page to which the user would be routed to when the user clicks on the settings button/link on the navigation bar.
  
 This folder contains the scripts for login and registration
 
