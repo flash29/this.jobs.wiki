@@ -1,3 +1,39 @@
+### Register User
+
+URL: `<base_url>/auth/register`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+        "userName" : "User Name",
+        "userEmail" : "useremail@ufl.edu",
+        "password": "******"
+}
+```
+Id associated to the user is an auto-incrementing value and is assigned directly in the database. `userName, userEmail` and `password` are required fields to register any user. All other user related details can be updated later in the profile section.
+Response:
+
+Possible Response status : `201, 400`
+
+Example: Response status 201
+The user has been registered and the response with status 201 shows the newly created user details.
+
+```
+{
+     "createdAt" : 1646363457
+     "following" : null
+     "password" : ""
+     "picture" : ""
+     "updatedAt: 0
+     "userId" : 1
+     "useremail" : "sai@sia.com"
+     "username" : "Sneha Paruchuri"
+}
+```
+### Login
+
 ### Retrieve Feed
 
 URL: `<base_url>/feed`
@@ -155,7 +191,7 @@ Code: 400
 ```
 
 ### Post a Comment
-URL: `localhost:8080/postcomment`
+URL: `<base_url>/postcomment`
 
 Request Method: `POST`
 
@@ -183,5 +219,323 @@ Code: 200 OK
         "createdBy": "userid",
         "commentData": "text here",
         "post_id" : 123
+}
+```
+
+### Get User Profile
+URL: `<base_url>/userprofile/:id`
+
+Request Method: `GET`
+
+Possible Response status: `200, 404`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+     "createdAt" : 1646363457
+     "following" : null
+     "password" : ""
+     "picture" : ""
+     "updatedAt" : 0
+     "userId" : 1
+     "useremail" : "sai@sia.com"
+     "username" : "Sneha Paruchuri"
+     "bio" : "Some useful info"
+     "education" : null
+     "projects" : null
+     "jobhistory" : null
+}
+```
+### Update Profile Picture
+URL: `<base_url>/updatepic`
+
+Request Method: `PUT`
+
+Payload: 
+```
+{
+        "userId": 1,
+        "picture": "base64 string"
+}
+```
+All the fields are mandatory
+
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+        "message": "Profile photo uploaded successfully"
+}
+```
+
+### Update Bio
+URL: `<base_url>/updatebio`
+
+Request Method: `PUT`
+
+Payload: 
+```
+{
+        "userId": 1,
+        "bio": "some info"
+}
+```
+All the fields are mandatory
+
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+        "message": "Successfully updated bio"
+}
+```
+### Add Education Details
+URL: `<base_url>/addeducation`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+        "insName": "UF",
+        "timeline": "string format of time",
+        "gpa" : "",
+        "userId" : 1
+}
+```
+
+Possible Response status: `201, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+        "educationId" : 1,
+        "insName": "UF",
+        "timeline": "string format of time",
+        "gpa" : "",
+        "userId" : 1
+}
+```
+### Add Job Details
+URL: `<base_url>/addjob`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+        "company" : "company 123",
+	"timeline" : "some time123",
+	"position" : "second position",
+	"userId" : 2
+}
+```
+
+Possible Response status: `201, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+        "jobHistoryId" : 1,
+        "company" : "company 123",
+	"timeline" : "some time123",
+	"position" : "second position",
+	"userId" : 2
+}
+```
+
+### Add Project Details
+URL: `<base_url>/addproject`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+        "projName" : "proj sample12",
+	"description" : "some desc12",
+	"userId" : 2
+}
+```
+
+Possible Response status: `201, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+        "projectId" : 1,
+        "projName" : "proj sample12",
+	"description" : "some desc12",
+	"userId" : 2
+}
+```
+
+### Update Education Details
+URL: `<base_url>/updateducation`
+
+Request Method: `PUT`
+
+Payload: 
+```
+{
+        "educationId" : 1,
+        "insName": "UF",
+        "timeline": "string format of time",
+        "gpa" : "",
+        "userId" : 1
+}
+```
+educationId and userId are mandatory
+
+Possible Response status: `201, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+        "educationId" : 1,
+        "insName": "UF",
+        "timeline": "string format of time",
+        "gpa" : "",
+        "userId" : 1
+}
+```
+
+### Update Job Details
+URL: `<base_url>/updatejob`
+
+Request Method: `PUT`
+
+Payload: 
+```
+{
+        "jobHistoryId": 1,
+	"company" : "company 123",
+	"timeline" : "some time123",
+	"position" : "second position",
+	"userId" : 2
+}
+```
+jobHistoryId and userId are mandatory
+
+Possible Response status: `201, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+        "jobHistoryId": 1,
+	"company" : "company 123",
+	"timeline" : "some time123",
+	"position" : "second position",
+	"userId" : 2
+}
+```
+
+### Update Job Details
+URL: `<base_url>/updatjob`
+
+Request Method: `PUT`
+
+Payload: 
+```
+{
+        "jobHistoryId": 1,
+	"company" : "company 123",
+	"timeline" : "some time123",
+	"position" : "second position",
+	"userId" : 2
+}
+```
+jobHistoryId and userId are mandatory
+
+Possible Response status: `201, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+        "jobHistoryId": 1,
+	"company" : "company 123",
+	"timeline" : "some time123",
+	"position" : "second position",
+	"userId" : 2
+}
+```
+
+### Update Project Details
+URL: `<base_url>/updateproject`
+
+Request Method: `PUT`
+
+Payload: 
+```
+{
+        "projectId" : 1,
+	"projName" : "proj sample12",
+	"description" : "some desc12",
+	"userId" : 2
+}
+```
+projectId and userId are mandatory
+
+Possible Response status: `201, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+        "projectId" : 1,
+	"projName" : "proj sample12",
+	"description" : "some desc12",
+	"userId" : 2
 }
 ```
