@@ -34,6 +34,30 @@ The user has been registered and the response with status 201 shows the newly cr
 ```
 ### Login
 
+URL: `<base_url>/auth/login`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+        "useremail" : "useremail@ufl.edu",
+        "password": "******"
+}
+```
+Both `useremail` and `password` are required. 
+Response:
+
+Possible Response status : `200, 400`
+
+Example:
+
+Response status : `200`
+```
+{
+    "token" : "abc"
+}
+```
 ### Retrieve Feed
 
 URL: `<base_url>/feed`
