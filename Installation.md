@@ -24,6 +24,8 @@ After the installation is complete use the command `npm start`.
 
 To run the unit tests, use the command `npm test`.
 
+To run the cypress tests, use the command `./node_modules/.bin/cypress`
+
 This starts a local server that hosts the react application at localhost:3000.
 
 ## Backend
