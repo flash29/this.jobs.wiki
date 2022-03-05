@@ -22,6 +22,8 @@ This command installs all the packages and sets up create react app `npm install
 
 After the installation is complete use the command `npm start`.
 
+To run the unit tests, use the command `npm test`.
+
 This starts a local server that hosts the react application at localhost:3000.
 
 ## Backend
