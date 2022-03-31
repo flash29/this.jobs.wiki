@@ -568,8 +568,6 @@ URL: `<base_url>/resumeupload/:id`
 
 Request Method: `POST`
 
-projectId and userId are mandatory
-
 Possible Response status: `200,400,500`
 
 Field name: `file`
