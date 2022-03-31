@@ -563,3 +563,34 @@ Code: 200 OK
 	"userId" : 2
 }
 ```
+### Upload Reusme
+URL: `<base_url>/resumeupload/:id`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+        "projectId" : 1,
+	"projName" : "proj sample12",
+	"description" : "some desc12",
+	"userId" : 2
+}
+```
+projectId and userId are mandatory
+
+Possible Response status: `200,400,500`
+
+Field name: `file`
+
+Message format: `Content-Type: multipart/form-data`
+
+Example
+
+Code: 200 OK
+
+```
+{
+      "filepath": "file/1850fe01-e30e-4276-8219-7d0bec483063.pdf"
+}
+```
