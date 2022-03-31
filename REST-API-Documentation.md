@@ -610,4 +610,34 @@ Code: 200 OK
     }
 ]
 ```
+### Apply to a Job posting
+URL: `<base_url>/applyjob`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+    "userId" : 2,
+    "jobId" : 1
+}
+```
+
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+    "applicationId": 2,
+    "userId": 2,
+    "jobId": 4,
+    "createdAt": 1648767818,
+    "updatedAt": 0
+}
+```
 
