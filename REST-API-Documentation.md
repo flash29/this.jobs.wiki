@@ -568,15 +568,6 @@ URL: `<base_url>/resumeupload/:id`
 
 Request Method: `POST`
 
-Payload: 
-```
-{
-        "projectId" : 1,
-	"projName" : "proj sample12",
-	"description" : "some desc12",
-	"userId" : 2
-}
-```
 projectId and userId are mandatory
 
 Possible Response status: `200,400,500`
