@@ -583,3 +583,31 @@ Code: 200 OK
       "filepath": "file/1850fe01-e30e-4276-8219-7d0bec483063.pdf"
 }
 ```
+### Retrieve all job postings
+URL: `<base_url>/getalljobposts`
+
+Request Method: `GET`
+
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+[
+    {
+        "jobId": 4,
+        "userId": 1,
+        "content": "Job posting 1",
+        "createdAt": 1648753603,
+        "updatedAt": 0,
+        "appliedUsersList": [],
+        "attachments": "",
+        "validTill": "0001-01-01T00:00:00Z"
+    }
+]
+```
+
