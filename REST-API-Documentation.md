@@ -563,7 +563,7 @@ Code: 200 OK
 	"userId" : 2
 }
 ```
-### Upload Reusme
+### Upload Resume
 URL: `<base_url>/resumeupload/:id`
 
 Request Method: `POST`
@@ -583,6 +583,115 @@ Code: 200 OK
       "filepath": "file/1850fe01-e30e-4276-8219-7d0bec483063.pdf"
 }
 ```
+### Create a Job posting
+URL: `<base_url>/jobpost`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+       "userId": 1,
+       "content":"Backend developer 3",
+       "validTill" : 1648767770,
+       "jobTitle" : "Backend Developer 3",
+       "org" : "abc",
+       "location" : "abc",
+       "salary" : "123K"
+}
+```
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+       "jobId" : 1,
+       "userId" : 1,
+       "createdAt" : 1648753603,
+       "content" : "Backend developer 3",
+       "validTill" : 1648767770,
+       "jobTitle" : "Backend Developer 3",
+       "org" : "abc",
+       "location" : "abc",
+       "salary" : "123K"
+}
+```
+
+### Update a Job posting
+URL: `<base_url>/jobpost/<job_id>`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+       "userId": 1,
+       "content":"Backend developer",
+       "validTill" : 1648767770,
+       "jobTitle" : "Backend Developer",
+       "org" : "abc",
+       "location" : "abc",
+       "salary" : "100K"
+}
+```
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+       "jobId" : 1,
+       "userId" : 1,
+       "createdAt" : 1648753603,
+       "content" : "Backend developer",
+       "validTill" : 1648767770,
+       "jobTitle" : "Backend Developer",
+       "org" : "abc",
+       "location" : "abc",
+       "salary" : "100K"
+}
+```
+### Apply to a Job posting
+URL: `<base_url>/applyjob`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+    "userId" : 2,
+    "jobId" : 1
+}
+```
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+[
+    {
+       "applicationId": 2,
+       "userId": 2,
+       "jobId": 2,
+       "createdAt": 1648767785,
+       "updatedAt": 0
+    }
+]
+```
+
 ### Retrieve all job postings
 URL: `<base_url>/getalljobposts`
 
@@ -606,22 +715,19 @@ Code: 200 OK
         "updatedAt": 0,
         "appliedUsersList": [],
         "attachments": "",
-        "validTill": "0001-01-01T00:00:00Z"
+        "validTill" : 1648767770,
+        "jobTitle" : "Backend Developer 3",
+        "org" : "abc",
+        "location" : "abc",
+        "salary" : "123K"
     }
 ]
 ```
-### Apply to a Job posting
-URL: `<base_url>/applyjob`
 
-Request Method: `POST`
+### Retrieve jobs posted by recruiter
+URL: `<base_url>/getjobposts/<user_id>`
 
-Payload: 
-```
-{
-    "userId" : 2,
-    "jobId" : 1
-}
-```
+Request Method: `GET`
 
 Possible Response status: `200, 400`
 
@@ -632,12 +738,29 @@ Example
 Code: 200 OK
 
 ```
-{
-    "applicationId": 2,
-    "userId": 2,
-    "jobId": 4,
-    "createdAt": 1648767818,
-    "updatedAt": 0
-}
+[
+    {
+        "jobId": 4,
+        "userId": 1,
+        "content": "Job posting 1",
+        "createdAt": 1648753603,
+        "updatedAt": 0,
+        "appliedUsersList":  [
+                                 {
+                                 "applicationId": 2,
+                                 "userId": 2,
+                                 "jobId": 2,
+                                 "createdAt": 1648767785,
+                                 "updatedAt": 0
+                                 }
+                              ],
+        "attachments": "",
+        "validTill" : 1648767770,
+        "jobTitle" : "Backend Developer 3",
+        "org" : "abc",
+        "location" : "abc",
+        "salary" : "123K"
+    }
+]
 ```
 
