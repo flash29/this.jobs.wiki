@@ -763,4 +763,37 @@ Code: 200 OK
     }
 ]
 ```
+#### Retrieve My Applications
+URL: `<base_url>/getappliedjobs/<user_id>`
 
+Request Method: `GET`
+
+![](./assets/appliedjobs.PNG)
+
+
+Possible Response status: `200, 404`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+[
+    {
+        "jobId": 4,
+        "userId": 1,
+        "content": "Job posting 1",
+        "createdAt": 1648753603,
+        "updatedAt": 0,
+        "appliedUsersList": [],
+        "attachments": "",
+        "validTill" : 1648767770,
+        "jobTitle" : "Backend Developer 3",
+        "org" : "abc",
+        "location" : "abc",
+        "salary" : "123K"
+    }
+]
+```
