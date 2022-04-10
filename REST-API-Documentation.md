@@ -462,41 +462,6 @@ Code: 200 OK
 ```
 
 ### Update Job Details
-URL: `<base_url>/updatejob`
-
-Request Method: `PUT`
-
-Payload: 
-```
-{
-        "jobHistoryId": 1,
-	"company" : "company 123",
-	"timeline" : "some time123",
-	"position" : "second position",
-	"userId" : 2
-}
-```
-jobHistoryId and userId are mandatory
-
-Possible Response status: `201, 400`
-
-Message format: `json`
-
-Example
-
-Code: 200 OK
-
-```
-{
-        "jobHistoryId": 1,
-	"company" : "company 123",
-	"timeline" : "some time123",
-	"position" : "second position",
-	"userId" : 2
-}
-```
-
-### Update Job Details
 URL: `<base_url>/updatjob`
 
 Request Method: `PUT`
@@ -763,7 +728,7 @@ Code: 200 OK
     }
 ]
 ```
-#### Retrieve My Applications
+### Retrieve My Applications
 URL: `<base_url>/getappliedjobs/<user_id>`
 
 Request Method: `GET`
