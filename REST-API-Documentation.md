@@ -797,3 +797,83 @@ Code: 200 OK
     }
 ]
 ```
+### Request a Connection
+URL: `<base_url>/requestconnection`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+	"requestedFrom" : 3,
+	"requestedTo" : 2
+}
+```
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+    "requestId": 9,
+    "requestedFrom": 3,
+    "requestorName" : "User3",
+    "requestedTo": 2,
+    "createdAt": 1649625788
+}
+```
+
+### Accept a Connection
+URL: `<base_url>/acceptconnection`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+	  "requestId" : 9,
+	  "requestedTo" : 2 (logged in user)
+}
+```
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+    "message:": "Accepted Connection from 3"
+}
+```
+
+#### Retrieve Connection Requests
+URL: `<base_url>/connectionrequests/<user_id>`
+
+Request Method: `GET`
+
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+[
+    {
+        "requestId": 9,
+        "requestedFrom": 3,
+        "requestorName": "User1",
+        "requestedTo": 2,
+        "createdAt": 1649625788
+    }
+]
+```
