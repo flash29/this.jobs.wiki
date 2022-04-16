@@ -842,3 +842,60 @@ Code: 200 OK
     }
 ]
 ```
+### Search for people with their name, email, bio, education, job history, projects.
+
+URL: <base_url>/search/people?search=<search_term>
+
+Request Method: GET
+
+Possible Response status: 200, 400, 500
+
+Message format: json
+
+Example
+
+Code: 200 OK
+```
+{
+        "userId": 1,
+        "useremail": "test1@test.com",
+        "username": "testusername",
+        "bio": "test user bio"
+}
+```
+```Code : 400 Bad request when the search term is not present.```
+
+```Code : 500 Internal server error when the search cannot retrieve results.```
+
+
+### Search for job posts
+
+URL: <base_url>/search/jobs?search=<search_term>
+
+Request Method: GET
+
+Possible Response status: 200, 400, 500
+
+Message format: json
+
+Example
+```
+Code: 200 OK
+
+{
+        "userId": "1",                       // creator id of job post
+        "useremail": "test1@test.com",
+        "username": "testusername",
+        "jobId": 7,
+        "content": "Job posting 1",
+        "createdAt": 1648858320,
+        "validTill": 1648958949,
+        "jobtitle": "sde",
+        "location": "gnv",
+        "org": "meta",
+        "salary": "10000"
+}
+```
+```Code : 400 Bad request when the search term is not present.```
+
+```Code : 500 Internal server error when the search cannot retrieve results.```
