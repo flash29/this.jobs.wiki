@@ -95,12 +95,13 @@ Payload:
 ```
 {
         "createdBy": "userId",
+        "creatorId": int id of creator
         "content": "new post",
         "tag" : "send the selected tag",
         "attachments" : "base64 converted string here"
 }
 ```
-Id representing the post is auto assigned and auto incremented in the backend. `createdBy` , `content` and `tag` are mandatory fields to create a new post. `attachments` can be any file which is base64 encoded
+Id representing the post is auto assigned and auto incremented in the backend. `creatorId` `createdBy` , `content` and `tag` are mandatory fields to create a new post. `attachments` can be any file which is base64 encoded
 
 Response:
 
