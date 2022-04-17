@@ -819,7 +819,7 @@ Code: 200 OK
 }
 ```
 
-#### Retrieve Connection Requests
+### Retrieve Connection Requests
 URL: `<base_url>/connectionrequests/<user_id>`
 
 Request Method: `GET`
@@ -843,9 +843,79 @@ Code: 200 OK
     }
 ]
 ```
+
+### Decline a Connection
+URL: `<base_url>/declineconnection`
+
+Request Method: `POST`
+
+Payload: 
+```
+{
+	  "requestId" : 9,
+	  "requestedTo" : 2 (logged in user)
+}
+```
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+{
+    "message:": "Declined Connection from 3"
+}
+```
+
+### Retrieve People You May Know
+URL: `<base_url>/peopleyoumayknow/<user_id>`
+
+Request Method: `GET`
+
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+[
+    {
+        "userId": 9,
+        "userName": "Some Name"
+    }
+]
+```
+
+#### Retrieve Followers
+URL: `<base_url>/followers/<user_id>`
+
+Request Method: `GET`
+
+Possible Response status: `200, 400`
+
+Message format: `json`
+
+Example
+
+Code: 200 OK
+
+```
+[
+    {
+        "userId": 9,
+        "userName": "Some Name"
+    }
+]
+```
 ### Search for people with their name, email, bio, education, job history, projects.
 
-URL: <base_url>/search/people?search=<search_term>
+URL: `<base_url>/search/people?search=<search_term>`
 
 Request Method: GET
 
@@ -871,7 +941,7 @@ Code: 200 OK
 
 ### Search for job posts
 
-URL: <base_url>/search/jobs?search=<search_term>
+URL: `<base_url>/search/jobs?search=<search_term>`
 
 Request Method: GET
 
