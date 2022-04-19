@@ -34,7 +34,7 @@ Upon clicking on the jobs icon in the navigation bar, the user is directed to 3 
 3. Employer View: This gives the user the facility to post any jobs that they wish to and the list of all the jobs posted will be displayed in the same page.
 
 ### How to run Unit Tests and Cypress Tests 
-Unit tests have been written for every component that was rendered. To run them, we can run the command "npm test" and get the results of all the tests./
+Unit tests have been written for every component that was rendered. To run them, we can run the command "npm test" and get the results of all the tests. \
 Cypress tests: For integration testing
 
 
